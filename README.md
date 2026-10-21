@@ -1,8 +1,8 @@
 # ☕ Qspider Java Practice Programs
 
-Welcome to my **Java Practice Programs** repository! This repository contains Java programs that I have written while learning and practicing Java programming concepts.
+Welcome to my **Java Practice Programs** repository! 🚀
 
-The goal of this repository is to strengthen my programming fundamentals, improve logical thinking, and build a strong foundation in Java.
+This repository contains Java programs that I have written while learning and practicing Java programming concepts. My goal is to strengthen my programming fundamentals, improve logical thinking, and build a strong foundation in Java through consistent practice.
 
 ## 📂 Project Structure
 
@@ -12,12 +12,19 @@ Qspider/
 │   ├── Demo.java
 │   ├── add.java
 │   ├── sub.java
-│   ├── musify.java
-│   ├── retangale.java
-│   ├── zomoto.java
-│   └── Other Java programs
+│   ├── UppercaseCharacter.java
+│   ├── LowercaseCharacter.java
+│   ├── CharacterCaseCheck.java
+│   ├── BitwiseANDORXOR.java
+│   ├── LeftAndRightShiftOperators.java
+│   ├── ConditionalOperatorEvenOrOdd.java
+│   ├── ConditionalOperatorPositiveOrNegative.java
+│   └── Other Java practice programs
+├── .gitignore
 └── README.md
 ```
+
+*Note: This structure highlights selected programs. Additional practice programs may be added as I continue learning Java.*
 
 ## 🛠️ Technologies Used
 
@@ -26,20 +33,25 @@ Qspider/
 - **IDE:** Eclipse / Visual Studio Code
 - **Version Control:** Git and GitHub
 
-## 📚 Programs Included
+## 📚 Topics Covered
 
-This repository includes practice programs covering:
+This repository includes practice programs covering the following Java concepts:
 
-- Basic Java syntax and program structure
-- Classes and objects
-- Methods and calculations
-- Arithmetic operations
-- Conditional statements and loops
-- Other Java programming exercises
+- **Java Fundamentals:** Basic syntax, classes, objects, and program structure
+- **Variables and Data Types:** Declaring and working with variables
+- **Operators:** Arithmetic, relational, and logical operators
+- **Character Handling:** Checking uppercase and lowercase characters using character ranges and ASCII values
+- **Bitwise Operators:** Bitwise AND (`&`), OR (`|`), and XOR (`^`)
+- **Shift Operators:** Left shift (`<<`) and right shift (`>>`)
+- **Conditional Operator:** Using the ternary operator (`?:`) to check even/odd and positive/negative numbers
+- **Methods and Calculations:** Practicing methods and basic calculations
+- **Problem-Solving:** Developing logical thinking through coding exercises
 
-*Note: The topics listed above describe the learning areas of this repository; the exact programs may vary as more exercises are added.*
+*Note: This list represents the topics practiced so far and will grow as I learn more Java concepts.*
 
 ## 🚀 How to Run the Programs
+
+Follow these steps to compile and run a Java program on your local machine.
 
 ### 1. Clone the repository
 
@@ -55,7 +67,7 @@ cd Qspider/JAVA
 
 ### 3. Compile a Java program
 
-For example:
+For example, to compile `Demo.java`:
 
 ```bash
 javac Demo.java
@@ -67,15 +79,31 @@ javac Demo.java
 java Demo
 ```
 
-**Note:** If a program uses a different class name, replace `Demo` with the name of the class containing the `main()` method. Use Java 17 or a compatible JDK.
+**Important:** Replace `Demo` with the class name containing the `main()` method for the program you want to run. Use Java 17 or a compatible JDK.
+
+## 🧹 Git Ignore Configuration
+
+Java compilation generates `.class` files containing compiled bytecode. These files are generated automatically and generally do not need to be committed to a source-code practice repository.
+
+The repository uses a `.gitignore` file to exclude compiled Java files:
+
+```gitignore
+# Ignore compiled Java bytecode
+*.class
+```
+
+This keeps the repository focused on `.java` source files and helps prevent generated files from being uploaded to GitHub.
+
+**Note:** `.gitignore` prevents untracked matching files from being added to Git; it does not automatically remove `.class` files that were already committed.
 
 ## 🎯 Learning Objectives
 
-- Develop a strong understanding of Java fundamentals.
-- Practice writing clean and readable code.
+- Build a strong understanding of Java fundamentals.
+- Practice writing clean, readable, and well-structured code.
 - Improve problem-solving and logical reasoning skills.
+- Understand operators, conditions, and character handling.
 - Track learning progress using Git and GitHub.
-- Build a collection of Java practice programs.
+- Maintain a growing collection of Java practice programs.
 
 ## 👨‍💻 Author
 
@@ -86,3 +114,7 @@ GitHub: [@Ravindra8829](https://github.com/Ravindra8829)
 ## 📄 License
 
 This repository is intended for learning and educational purposes.
+
+---
+
+⭐ *Learning Java one program at a time!*

@@ -1,0 +1,7 @@
+-- Question 7: WAQTD THE PHONENUMBER, EMAIL, MANAGERID FROM EMPLOYEE TABLE.
+--
+-- Explanation:
+-- Display phone number, email and manager ID from EMPLOYEES.
+
+SELECT PHONE_NUMBER, EMAIL, MANAGER_ID
+FROM EMPLOYEES;

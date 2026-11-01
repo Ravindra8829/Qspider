@@ -1,0 +1,8 @@
+-- Question 11: WAQTD NAME AND SALARY GIVEN TO AN EMPLOYEE IF EMPLOYEE EARNS A COMMISSION OF RUPEES 1400.
+--
+-- Explanation:
+-- Display employee name and salary when COMM is 1400.
+
+SELECT ENAME, SAL
+FROM EMP
+WHERE COMM = 1400;

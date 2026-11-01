@@ -41,8 +41,6 @@ public class GreatestOfSixNumbers {
         } else {
             System.out.println("Two or more numbers have the same greatest value.");
         }
-
-        sc.close();
     }
 }
 
@@ -55,7 +53,7 @@ Logic Explanation:
    a, b, c, d, e, and f.
 
 3. The first if condition checks whether a is greater than
-   all the remaining five numbers.
+   all the other five numbers.
 
 4. If the first condition is false, the first else-if checks
    whether b is greater than all the other five numbers.
@@ -67,8 +65,8 @@ Logic Explanation:
    must be true to identify a number as the greatest.
 
 7. If none of the conditions is true, the final else block
-   executes. This handles cases where two or more numbers
-   share the greatest value.
+   executes. It handles cases where two or more numbers
+   have the same greatest value.
 
-8. Finally, we close the Scanner object.
+8. Finally, the program displays the greatest number.
 */

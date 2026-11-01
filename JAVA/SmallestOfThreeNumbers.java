@@ -26,8 +26,6 @@ public class SmallestOfThreeNumbers {
         } else {
             System.out.println("Two or more numbers have the same smallest value.");
         }
-
-        sc.close();
     }
 }
 
@@ -51,5 +49,5 @@ Logic Explanation:
 6. If none of these conditions is true, the final else block executes.
    This handles cases where two or more numbers share the smallest value.
 
-7. Finally, we close the Scanner object.
+7. The program finishes after displaying the smallest number.
 */

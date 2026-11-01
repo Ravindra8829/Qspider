@@ -21,8 +21,6 @@ public class CompareTwoNumbers {
         } else if (a == b) {
             System.out.println("Both numbers are equal.");
         }
-
-        sc.close();
     }
 }
 

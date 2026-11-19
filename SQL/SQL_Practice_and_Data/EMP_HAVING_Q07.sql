@@ -1,0 +1,5 @@
+-- Q07: HIREDATE values duplicated in EMP table.
+SELECT HIREDATE
+FROM EMP
+GROUP BY HIREDATE
+HAVING COUNT(*) > 1;

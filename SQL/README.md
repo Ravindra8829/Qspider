@@ -118,7 +118,7 @@ These datasets are used to execute SQL statements and practice queries.
 ## Connect
 
 - **GitHub:** [Github](https://github.com/Ravindra8829)
-- **LinkedIn:** [LinkedIn] (https://www.linkedin.com/in/ravindra-suthar/)
+- **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/ravindra-suthar/)
 
 ---
 

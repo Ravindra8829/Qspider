@@ -9,6 +9,8 @@ The goal of this folder is to keep SQL learning material organized by topic so t
 ```text
 SQL/
 │
+├── README.md
+│
 ├── Database_Tables/
 │   ├── EMP_Database/
 │   └── HR_Database/
@@ -19,7 +21,9 @@ SQL/
 │   ├── Multi_Row_Functions/
 │   ├── GROUP_BY/
 │   ├── HAVING/
-│   └── Other_SQL_Practice/
+│   ├── Other_SQL_Practice/
+│   ├── SQL_All_Any_Assignment/
+│   └── SQL_Max_Min_Subquery_Assignment/
 │
 └── SQL_Subquery_Practice/
     ├── SUBQUERY_Q01.sql
@@ -87,14 +91,19 @@ Practice includes department-wise and job-wise aggregate questions.
 
 ## 6. Subquery Practice
 
-The `SQL_Subquery_Practice/` folder contains 20 individual Oracle SQL practice files.
+The `SQL_Subquery_Practice/` folder contains individual Oracle SQL practice files.
 
-Each `.sql` file includes:
-- The original practice question as a SQL comment.
-- A short explanation of the approach.
+The assignment folders inside `SQL_Practice_and_Data/` contain additional subquery practice:
+
+- **SQL_All_Any_Assignment:** Practice questions using `ALL` and `ANY` operators with subqueries.
+- **SQL_Max_Min_Subquery_Assignment:** Practice questions using `MAX()` and `MIN()` functions with subqueries.
+
+Each SQL practice file includes:
+- The practice question as a SQL comment.
+- A short explanation of the approach, where applicable.
 - The corresponding SQL query.
 
-The questions use subqueries to compare employee salary, annual salary, job designation, department number, and hire date with values retrieved for specific employees.
+The questions use subqueries to compare employee salary, annual salary, job designation, department number, and hire date with values retrieved from the database.
 
 ## 7. Database Table Scripts and Practice Data
 
@@ -117,7 +126,7 @@ These datasets are used to execute SQL statements and practice queries.
 
 ## Connect
 
-- **GitHub:** [Github](https://github.com/Ravindra8829)
+- **GitHub:** [GitHub](https://github.com/Ravindra8829)
 - **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/ravindra-suthar/)
 
 ---
